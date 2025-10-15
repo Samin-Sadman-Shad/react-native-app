@@ -1,0 +1,6 @@
+@Farm.Tanks.Api_HostAddress = http://localhost:5045
+
+GET {{Farm.Tanks.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
