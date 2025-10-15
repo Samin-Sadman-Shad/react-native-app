@@ -1,0 +1,104 @@
+.tank-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  margin: 8px;
+  width: 200px;
+  height: 280px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tank-card.clickable:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+}
+
+.tank-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.tank-name {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+  color: #333;
+}
+
+.tank-status {
+  padding: 4px 8px;
+  border-radius: 12px;
+  color: white;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.tank-visual {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 16px 0;
+}
+
+.tank-container {
+  width: 80px;
+  height: 120px;
+  border: 3px solid #ddd;
+  border-radius: 8px;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  background: #f5f5f5;
+  overflow: hidden;
+}
+
+.tank-fill {
+  width: 100%;
+  transition: height 0.3s ease;
+  border-radius: 0 0 5px 5px;
+  opacity: 0.8;
+}
+
+.tank-level-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 12px;
+  font-weight: 600;
+  color: #333;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 2px 6px;
+  border-radius: 4px;
+  z-index: 10;
+}
+
+.tank-info {
+  text-align: center;
+}
+
+.tank-percentage {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.tank-capacity {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.tank-last-updated {
+  font-size: 11px;
+  color: #999;
+}
